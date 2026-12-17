@@ -5,7 +5,7 @@ on:
     - cron: "0 0 * * 1" # Run at midnight every Monday
   workflow_dispatch:
 env:
-  GH_PAGES_URL: vladmirtxrx.github.io/nvidia-helm-mirror
+  GH_PAGES_URL: vladimirtxrx.github.io/nvidia-helm-mirror
   REGISTRY_SOURCE: https://helm.ngc.nvidia.com/nvidia/ai-dynamo/charts
 permissions:
   contents: write
