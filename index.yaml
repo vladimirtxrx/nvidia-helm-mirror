@@ -5,7 +5,7 @@ entries:
       dynamo.nvidia.com/grove-version: v0.2.0-beta1
     apiVersion: v2
     appVersion: 1.7.1
-    created: "2026-12-17T13:30:11.017363173Z"
+    created: "2026-12-17T13:41:05.146864122Z"
     dependencies:
     - condition: dynamo-operator.enabled
       name: dynamo-operator
@@ -42,13 +42,13 @@ entries:
     name: dynamo-platform
     type: application
     urls:
-    - https://vladmirtxrx.github.io/nvidia-helm-mirror/charts/dynamo-platform-1.7.1.tgz
+    - https://vladimirtxrx.github.io/nvidia-helm-mirror/charts/dynamo-platform-1.7.1.tgz
     version: 1.7.1
   - annotations:
       dynamo.nvidia.com/grove-version: v0.1.0-alpha.14
     apiVersion: v2
     appVersion: 1.6.1
-    created: "2026-12-17T13:30:10.995527632Z"
+    created: "2026-12-17T13:41:05.112002292Z"
     dependencies:
     - condition: dynamo-operator.enabled
       name: dynamo-operator
@@ -85,11 +85,11 @@ entries:
     name: dynamo-platform
     type: application
     urls:
-    - https://vladmirtxrx.github.io/nvidia-helm-mirror/charts/dynamo-platform-1.6.1.tgz
+    - https://vladimirtxrx.github.io/nvidia-helm-mirror/charts/dynamo-platform-1.6.1.tgz
     version: 1.6.1
   - apiVersion: v2
     appVersion: 1.5.0
-    created: "2026-12-17T13:30:10.978361027Z"
+    created: "2026-12-17T13:41:05.086090545Z"
     dependencies:
     - condition: dynamo-operator.enabled
       name: dynamo-operator
@@ -126,12 +126,12 @@ entries:
     name: dynamo-platform
     type: application
     urls:
-    - https://vladmirtxrx.github.io/nvidia-helm-mirror/charts/dynamo-platform-1.5.0.tgz
+    - https://vladimirtxrx.github.io/nvidia-helm-mirror/charts/dynamo-platform-1.5.0.tgz
     version: 1.5.0
   modelexpress:
   - apiVersion: v2
     appVersion: 0.9.0
-    created: "2026-12-17T13:30:11.020497398Z"
+    created: "2026-12-17T13:41:05.150876403Z"
     description: A Helm chart for ModelExpress - a AI model cache management service
     digest: 3b34ca8fffbdfb123213390325f5ecd2dbe0e2273b1792350ecd5512a7f1eb2c
     home: https://github.com/ai-dynamo/modelexpress/
@@ -146,11 +146,11 @@ entries:
     - https://github.com/ai-dynamo/modelexpress/
     type: application
     urls:
-    - https://vladmirtxrx.github.io/nvidia-helm-mirror/charts/modelexpress-0.9.0.tgz
+    - https://vladimirtxrx.github.io/nvidia-helm-mirror/charts/modelexpress-0.9.0.tgz
     version: 0.9.0
   - apiVersion: v2
     appVersion: 0.7.0
-    created: "2026-12-17T13:30:11.019246905Z"
+    created: "2026-12-17T13:41:05.149330216Z"
     description: A Helm chart for ModelExpress - a AI model cache management service
     digest: f892b09d19f149aebd60f6281db5692d64e3f7974821053ca0625828bf52c98b
     home: https://github.com/ai-dynamo/modelexpress/
@@ -165,11 +165,11 @@ entries:
     - https://github.com/ai-dynamo/modelexpress/
     type: application
     urls:
-    - https://vladmirtxrx.github.io/nvidia-helm-mirror/charts/modelexpress-0.7.0.tgz
+    - https://vladimirtxrx.github.io/nvidia-helm-mirror/charts/modelexpress-0.7.0.tgz
     version: 0.7.0
   - apiVersion: v2
     appVersion: 0.6.0
-    created: "2026-12-17T13:30:11.018060356Z"
+    created: "2026-12-17T13:41:05.147791794Z"
     description: A Helm chart for ModelExpress - a AI model cache management service
     digest: 06c4f9ea7cc0f5cfd76f304ef527bf3ea738491d52148488398d6d4e3f0759d0
     home: https://github.com/ai-dynamo/modelexpress/
@@ -184,6 +184,6 @@ entries:
     - https://github.com/ai-dynamo/modelexpress/
     type: application
     urls:
-    - https://vladmirtxrx.github.io/nvidia-helm-mirror/charts/modelexpress-0.6.0.tgz
+    - https://vladimirtxrx.github.io/nvidia-helm-mirror/charts/modelexpress-0.6.0.tgz
     version: 0.6.0
-generated: "2026-12-17T13:30:10.960748527Z"
+generated: "2026-12-17T13:41:05.055547845Z"
